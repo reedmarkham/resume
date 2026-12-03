@@ -1,0 +1,107 @@
+\documentclass{ExpressiveResume}
+
+% ----- Resume -----
+\begin{document}
+
+% ----- Header -----
+\resumeheader[
+    firstname=Reed,
+    lastname=Markham,
+    email=reedmarkham@gmail.com,
+    city=Washington,
+    state=DC,
+    github=reedmarkham
+    ]
+    
+\summary{9 years of experience across data science and engineering in Fortune 500 and nonprofit organizations}
+    
+% ----- Skills -----
+\section{\textbf{Technical Skills}}
+
+\skills{%
+
+    \skillcategory{Programming Languages}{Python, SQL, TypeScript}
+    
+    \skillcategory{Data Visualization and Business Intelligence}{Streamlit, Tableau}
+
+    \skillcategory{Cloud Platforms}{Amazon Web Services (AWS), Google Cloud Platform (GCP)}
+
+    \skillcategory{Data and ML Services}{AWS Bedrock, Glue, Redshift, BigQuery, Dataproc (Apache Hive, PySpark), Composer (Apache Airflow)}
+    
+    \skillcategory{Software Development}{AWS CDK, CloudFormation, Step Functions, ECR, Docker, FastAPI, git, GitHub Actions}
+    
+} 
+
+% ----- Experience -----
+\section{\textbf{Experience}}
+
+\experience{National Council of Architectural Registration Boards}{
+
+    \role{Data Engineer}{September 2025 - Present}
+
+    \achievement{
+        Built a \href{https://www.ncarb.org/get-licensed/licensing-requirements-tool\#ai}{GenAI chatbot} to answer architect licensure questions, achieving 75\% accuracy
+    }
+    
+    \achievement{
+        Integrated vendor APIs into data pipelines hosted on AWS with weekly success rates above 99\%
+    }
+    
+    \achievement{
+        Improved legacy data pipelines with incremental load patterns that reduced runtime by 83\%
+    }
+    
+    \achievement{
+        Audited AWS resources and migrated key jobs to GitHub for version control and CloudFormation for infrastructure-as-code, saving \$20K \mbox{annually} by consolidating legacy infrastructure
+    }
+     
+    \achievement{
+        Automated monitoring for a 500+ table and view AWS Redshift data warehouse of 300M rows
+    }
+    
+    \achievement{
+        Enabled hosted Python modeling by integrating AWS SageMaker with GitHub and AWS Redshift, supporting 2 Data Scientists
+    }
+    
+    \achievement{
+        Reduced developer wait time for GitHub Actions CI/CD from 60 minutes to under 10 by improving artifact handling
+    }
+    
+} 
+
+\experience{SiriusXM}{
+
+    \role{Senior Product Analyst}{August 2017 - March 2025}
+
+    \achievement{
+        Provisioned AWS SageMaker Studio for a Data Science team of 50+, using TypeScript and AWS CDK for infrastructure as code and GitHub Actions for CI/CD
+    }
+    
+    \achievement{
+        Added features to an album-classification ML pipeline that improved accuracy for the key original-album class by 10\% using SQL, Spark, and Airflow
+    }
+    
+    \achievement{
+        Developed a suite of Tableau dashboards used daily by the Music Programming team, supported by batch data pipelines built with SQL and Airflow
+    }
+    
+    \achievement{
+        Analyzed terabytes of data with SQL to identify \$1M in annual royalty-payment savings by resolving data-quality bugs
+    }
+    
+    \achievement{
+        Optimized SQL queries, reducing run times by up to 75\%
+    }
+
+    \achievement{
+        Advanced from Associate Product Analyst to Product Analyst to Senior Product Analyst
+    }
+
+}
+
+% ----- Education -----
+\section{\textbf{Education}}
+
+\degree{B.S. Industrial and Systems Engineering, \mbox{\honors{magna cum laude}}}{University of Southern California}{2017}
+
+\end{document}
